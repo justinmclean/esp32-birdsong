@@ -1,0 +1,10 @@
+The trained model (runs/birds/model17.pt, runs/birds/qexpert_model17_20_*.pt, the 8-bit
+app/generated/*.espdl and benchmarks/*/model/*.espdl) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+It was trained and tested on 1,970 bird recordings from xeno-canto (https://xeno-canto.org), each under
+its own Creative Commons licence, most of them Non-Commercial. CREDITS.csv lists every
+recording with its recordist, licence and link. The "none" class was trained on ESC-50
+(https://github.com/karolpiczak/ESC-50), which is CC BY-NC 3.0. The recordings themselves are
+not in this repo. Because of their terms, the model is offered for non-commercial use only.

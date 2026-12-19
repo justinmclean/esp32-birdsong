@@ -1,0 +1,11 @@
+# Recordings, BirdNET labels and cut windows are made by training/ and never published.
+.venv/
+__pycache__/
+/data
+# Keep only the trained backbone and experts the app was exported from.
+runs/*
+!runs/birds/
+runs/birds/*
+!runs/birds/model17.pt
+!runs/birds/qexpert_model17_20_*.pt
+.pio/
