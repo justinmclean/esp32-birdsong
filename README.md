@@ -15,6 +15,8 @@ The write-up: [A bird song spotter on an ESP32-S3 that learns new birds without 
 
 The trained model is in this repo. The 8-bit backbone and 20 experts the app runs are in `app/generated/`, and the float checkpoints they were exported from are in `runs/birds/`: `model17.pt` (the backbone, trained on 17 birds) and `qexpert_model17_20_<bird>.pt` (the experts). Clone the repo and you can build the app without training anything.
 
+The same files, with a model card, are on Hugging Face: [jmclean/esp32-birdsong](https://huggingface.co/jmclean/esp32-birdsong).
+
 ## Run it
 
 With [PlatformIO](https://platformio.org):
